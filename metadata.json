@@ -1,0 +1,7 @@
+{
+  "name": "Copy of WEPACK OMS",
+  "description": "Professional Printing and Packaging Order Management System for end-to-end production tracking, finance gates, and real-time factory insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
